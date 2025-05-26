@@ -20,7 +20,7 @@
 
 **👨‍💻 Fernando - Desarrollador Apasionado 🚀**
 
-🎂 **Edad:** Joven y lleno de energía (28/08/09)  
+🎂 **Edad:** Joven y lleno de energía  
 🌍 **Ubicación:** Programando desde cualquier lugar  
 💻 **Especialidad:** Full Stack Development  
 🎯 **Misión:** Crear soluciones que impacten positivamente  
